@@ -3,7 +3,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=12&duration=1&pause=1000&color=A49471&center=true&vCenter=true&width=200&height=35&lines=art+cr%3A+bearbeerxn+on+tt" alt="Typing SVG" />
 </a>
   <br>
-  <img src="images333/nexe333.PNG" width="400" alt="Верхнее фото" />
+  <img src="images333/nexe333.PNG" width="350" alt="Верхнее фото" />
 </div>
 
 <sub>
@@ -13,7 +13,7 @@
 
 
 <div>
-  <img align="right" src="images333/nexe444.PNG" width="420" alt="Правое фото" />
+  <img align="right" src="images333/nexe444.PNG" width="400" alt="Правое фото" />
 
   <p>
     <sub>
