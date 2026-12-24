@@ -1,32 +1,25 @@
-
-
-<br>
-
-<!-- 2. АНИМИРОВАННЫЙ ПЕЧАТАЮЩИЙСЯ ЗАГОЛОВОК (тёмно-песочный цвет, шрифт Cinzel) -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Aubrey&weight=600&size=25&pause=1000&color=A99C74&width=800&height=70&lines=-%CB%8F%CB%8B+%C9%B4%C9%AA%E1%B4%87+%E1%B4%8D%E1%B4%8F%C9%A2%C4%99+%E1%B4%98%E1%B4%80%E1%B4%9B%CA%80%E1%B4%A2%E1%B4%87%C4%87+%C9%B4%E1%B4%80+s%E1%B4%A1%C3%B3%E1%B4%8A+%E1%B4%84%C9%AA%E1%B4%87%C5%84%2C+%C9%B4%C9%AA%E1%B4%87%C9%B4%E1%B4%80%E1%B4%A1%C9%AA%E1%B4%85%E1%B4%A2%C4%99+s%C9%AA%C4%99+%CB%8A%CB%8E-" alt="Typing SVG" /></a>
-
-<br>
-
-<!-- 3. СЕРЕДИНА БЕЗ РАМОК: ФОТО СЛЕВА — ТЕКСТ И ССЫЛКИ В ЦЕНТРЕ — ФОТО СПРАВА -->
+<!-- 1. ВЕРХНИЙ БЛОК: маленькая надпись и картинка посередине -->
 <div align="center">
-  <img align="left" src="images2/left.png" width="200" alt="Фото слева" />
-  <img align="right" src="images2/right.png" width="300" alt="Фото справа" />
-  
-  <br><br><br>
-  
-  <!-- Текст в центре сделан через SVG, чтобы сохранить точно такой же цвет и необычный шрифт -->
-  <img src="https://demolab.com" alt="eng/rus/pol" />
-  
-  <br><br>
-  
-  <p>
-    <a href="https://example.com"><b>𝖘𝖎𝖙𝖊 𝟏</b></a><br><br>
-    <a href="https://example.com"><b>𝖘𝖎𝖙𝖊 𝟐</b></a><br><br>
-    <a href="https://t.me"><b>𝖙𝖊𝖑𝖊𝖌𝖗𝖆𝖒</b></a>
-  </p>
+  <img src="https://demolab.com" alt="art cr: bearbeerxn on tt" />
+  <br>
+  <img src="images/top.png" width="160" alt="Верхнее фото" />
 </div>
 
-<!-- Сброс обтекания, чтобы нижний баннер встал строго под боковыми фото -->
-<br clear="both"/>
-<br>
+<br><br>
 
+<!-- 2. НИЖНИЙ БЛОК: справа картинка, слева печатающийся текст и плеер -->
+<div>
+  <!-- Картинка справа в углу -->
+  <img align="right" src="images/right.png" width="320" alt="Правое фото" />
+
+  <!-- Печатающийся текст серо-песочного цвета (#A89E8E) -->
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A49471&width=435&lines=%E2%8B%86.+%F0%90%99%9A%CB%9A%E0%BF%94+%F0%9D%90%B4%F0%9D%91%99%F0%9D%91%92+%F0%9D%91%87%F0%9D%91%A6+%F0%9D%91%9B%F0%9D%91%96%F0%9D%91%94%F0%9D%91%91%F0%9D%91%A6+%F0%9D%91%9B%F0%9D%91%96%F0%9D%91%92+%F0%9D%91%9D%F0%9D%91%9C%F0%9D%91%91%F0%9D%91%91%F0%9D%91%8E%F0%9D%91%A0%F0%9D%91%A7+%F0%9D%91%A0%F0%9D%91%96%C4%99+%F0%9D%9C%97%F0%9D%9C%9A%CB%9A%E2%8B%86" alt="Typing SVG" /></a>
+  <br><br>
+
+  <!-- Оверлей плеера Myslovitz - Nienawiść слева внизу (кликабельный, ведёт на Spotify) -->
+  <a href="https://spotify.com" target="_blank">
+    <img src="images/player.svg" width="340" alt="Myslovitz - Nienawiść" />
+  </a>
+</div>
+
+<br clear="both"/>
