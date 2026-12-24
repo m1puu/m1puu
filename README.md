@@ -13,7 +13,7 @@
 
 
 <div>
-  <img align="right" src="images333/nexe444.PNG" width="400" alt="Правое фото" />
+  <img align="right" src="images333/nexe444.PNG" width="450" alt="Правое фото" />
 
   <p>
     <sub>
@@ -23,6 +23,10 @@
       language tho, so i will probably<br>
       be a bit slow! srry :D)<br>
       ✮ ⋆ ˚｡𖦹 ⋆｡°✩
+      <br><br>
+      i'm not really a talkative<br>
+      person, i apologize if this caused<br>
+      you any discomfort at all!<br>
     </sub>
   </p>
   <br>
