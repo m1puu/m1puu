@@ -18,7 +18,7 @@
   <rect x="74" y="56" width="215" height="3" rx="1.5" fill="#322E27"/>
   <rect x="74" y="56" width="82" height="3" rx="1.5" fill="#B19B6C"/>
 
-  <!-- Кнопка паузы/воспроизведения -->
+  <!-- Кнопка паузы -->
   <circle cx="311" cy="37" r="14" fill="#25221C" stroke="#B19B6C" stroke-width="1.2"/>
   <rect x="307" y="31" width="3" height="12" rx="1" fill="#D8CEBE"/>
   <rect x="313" y="31" width="3" height="12" rx="1" fill="#D8CEBE"/>
