@@ -31,6 +31,8 @@
   <br><br><br>
 
 <br>
-<p align="center" dir="auto">
+<p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://camo.githubusercontent.com/858506911141b75be92167553c2cbf99358a26f0c72eedbed5f39c292eceb28e/68747470733a2f2f73706f746966792d6769746875622d70726f66696c652e6b697474696e616e782e636f6d2f6170692f766965773f7569643d3331696e6d70796467756d736761366d786262653672767a37756d7126636f7665725f696d6167653d74727565267468656d653d6e6f7661746f72656d2673686f775f6f66666c696e653d66616c7365266261636b67726f756e645f636f6c6f723d31323132313226696e7465726368616e67653d66616c73652670726f66616e6974793d66616c736526686964655f72656d61737465723d66616c7365266261725f636f6c6f723d454541444143266261725f636f6c6f725f636f7665723d66616c7365" data-canonical-src="https://spotify-github-profile.kittinanx.com/api/view?uid=31inmpydgumsga6mxbbe6rvz7umq&amp;cover_image=true&amp;theme=novatorem&amp;show_offline=false&amp;background_color=121212&amp;interchange=false&amp;profanity=false&amp;hide_remaster=false&amp;bar_color=EEADAC&amp;bar_color_cover=false" style="max-width: 100%;">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ma7y2j4qtxqd2udxtnryqla6fi&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false">
+  </a>
+</p>
