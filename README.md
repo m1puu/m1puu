@@ -4,36 +4,28 @@
   <img src="images333/nexe333.PNG" width="400" alt="Верхнее фото" />
 </div>
 
-<p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/5b0879e612917ce17614b04dbc59406f1fb2608bc28b591db0428686afcfa96f/68747470733a2f2f692e6962622e636f2f424b765977786b502f494d472d313137382e706e67"><img src="https://camo.githubusercontent.com/5b0879e612917ce17614b04dbc59406f1fb2608bc28b591db0428686afcfa96f/68747470733a2f2f692e6962622e636f2f424b765977786b502f494d472d313137382e706e67" width="35%" align="left" data-canonical-src="https://i.ibb.co/BKvYwxkP/IMG-1178.png" style="max-width: 100%;"></a></p>
-<p dir="auto"><br><br><br><br><br><br><br><br></p>
-<p align="center" dir="auto">
-<math-renderer class="js-inline-math" style="display: inline-block" data-run-id="8f50b396e1523980aa1059aa22a5f43c">${\large\textsf{\color{#F2BDBF} ✙ 𝘦𝘯𝘨 : 09 ⌣}}$</math-renderer>
-</p>
-<p align="center" dir="auto">
-<math-renderer class="js-inline-math" style="display: inline-block" data-run-id="8f50b396e1523980aa1059aa22a5f43c">${\large\textsf{\color{#F2BDBF} ﹙}}$</math-renderer>
-<a href="https://sauceboss.straw.page" rel="nofollow">𝘴𝘵𝘳𝘢𝘸𝘱𝘢𝘨𝘦</a> /
-<a href="https://saucebxss.atabook.org" rel="nofollow">𝘢𝘵𝘢𝘣𝘰𝘰𝘬</a>
-<math-renderer class="js-inline-math" style="display: inline-block" data-run-id="8f50b396e1523980aa1059aa22a5f43c">${\large\textsf{\color{#F2BDBF} ﹚}}$</math-renderer>
-</p>
-<p align="center" dir="auto">
-<math-renderer class="js-inline-math" style="display: inline-block" data-run-id="8f50b396e1523980aa1059aa22a5f43c">${\large\textsf{\color{#F2BDBF} 𓈒}}$</math-renderer>
-<a href="https://pronouns.cc/@sauceboss" rel="nofollow">𝘱𝘳𝘰𝘯𝘰𝘶𝘯𝘴</a>
-<math-renderer class="js-inline-math" style="display: inline-block" data-run-id="8f50b396e1523980aa1059aa22a5f43c">${\large\textsf{\color{#F2BDBF} ׄ}}$</math-renderer>
-</p>
-<br>
-<p align="center" dir="auto">
-  <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/f52b4a966986f0dedf667b63b78d402b714244cc7f33fcdba7db613ba96af75f/68747470733a2f2f726561646d652d747970696e672d7376672e64656d6f6c61622e636f6d3f666f6e743d47656f726769612673697a653d3230266475726174696f6e3d363030302670617573653d3235303026636f6c6f723d4632424442462663656e7465723d74727565267643656e7465723d747275652677696474683d343335266c696e65733d2545322538302539452b2546302539442539382541322546302539442539382542342b2546302539442539382542332546302539442539382542302546302539442539382541342546302539442539382541432b2546302539442539382541322546302539442539382542342b2546302539442539382542342546302539442539382542302546302539442539382541442546302539442539382541412546302539442539382541352b2546302539442539382541342546302539442539382541322546302539442539382541462b2546302539442539382541332546302539442539382541362e2545312539302539462b254532253830253943"><img src="https://camo.githubusercontent.com/f52b4a966986f0dedf667b63b78d402b714244cc7f33fcdba7db613ba96af75f/68747470733a2f2f726561646d652d747970696e672d7376672e64656d6f6c61622e636f6d3f666f6e743d47656f726769612673697a653d3230266475726174696f6e3d363030302670617573653d3235303026636f6c6f723d4632424442462663656e7465723d74727565267643656e7465723d747275652677696474683d343335266c696e65733d2545322538302539452b2546302539442539382541322546302539442539382542342b2546302539442539382542332546302539442539382542302546302539442539382541342546302539442539382541432b2546302539442539382541322546302539442539382542342b2546302539442539382542342546302539442539382542302546302539442539382541442546302539442539382541412546302539442539382541352b2546302539442539382541342546302539442539382541322546302539442539382541462b2546302539442539382541332546302539442539382541362e2545312539302539462b254532253830253943" data-canonical-src="https://readme-typing-svg.demolab.com?font=Georgia&amp;size=20&amp;duration=6000&amp;pause=2500&amp;color=F2BDBF&amp;center=true&amp;vCenter=true&amp;width=435&amp;lines=%E2%80%9E+%F0%9D%98%A2%F0%9D%98%B4+%F0%9D%98%B3%F0%9D%98%B0%F0%9D%98%A4%F0%9D%98%AC+%F0%9D%98%A2%F0%9D%98%B4+%F0%9D%98%B4%F0%9D%98%B0%F0%9D%98%AD%F0%9D%98%AA%F0%9D%98%A5+%F0%9D%98%A4%F0%9D%98%A2%F0%9D%98%AF+%F0%9D%98%A3%F0%9D%98%A6.%E1%90%9F+%E2%80%9C" style="max-width: 100%;"></a>
-</p>
+<br><br><br>
+
+<!-- 2. НИЖНИЙ БЛОК: справа картинка, слева печатающийся текст и плеер -->
+<div>
+  <!-- Картинка справа в углу -->
+  <img align="right" src="images333/nexe444.PNG" width="500" alt="Правое фото" />
+
+  <!-- Печатающийся текст серо-песочного цвета (#A89E8E) -->
+ <br> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A49471&width=435&lines=%E2%8B%86.+%F0%90%99%9A%CB%9A%E0%BF%94+%F0%9D%90%B4%F0%9D%91%99%F0%9D%91%92+%F0%9D%91%87%F0%9D%91%A6+%F0%9D%91%9B%F0%9D%91%96%F0%9D%91%94%F0%9D%91%91%F0%9D%91%A6+%F0%9D%91%9B%F0%9D%91%96%F0%9D%91%92+%F0%9D%91%9D%F0%9D%91%9C%F0%9D%91%91%F0%9D%91%91%F0%9D%91%8E%F0%9D%91%A0%F0%9D%91%A7+%F0%9D%91%A0%F0%9D%91%96%C4%99+%F0%9D%9C%97%F0%9D%9C%9A%CB%9A%E2%8B%86" alt="Typing SVG" /></a>
+  <br><br>
+
+ 
+  <sub>
+    eng/rus/pl (≧◡≦)<br>
+    (english isn't my first<br>
+    language tho)<br>
+    ✮ ⋆ ˚｡𖦹 ⋆｡°✩
+  </sub>
+
+  <br><br><br>
+
 <br>
 <p align="center" dir="auto">
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://camo.githubusercontent.com/858506911141b75be92167553c2cbf99358a26f0c72eedbed5f39c292eceb28e/68747470733a2f2f73706f746966792d6769746875622d70726f66696c652e6b697474696e616e782e636f6d2f6170692f766965773f7569643d3331696e6d70796467756d736761366d786262653672767a37756d7126636f7665725f696d6167653d74727565267468656d653d6e6f7661746f72656d2673686f775f6f66666c696e653d66616c7365266261636b67726f756e645f636f6c6f723d31323132313226696e7465726368616e67653d66616c73652670726f66616e6974793d66616c736526686964655f72656d61737465723d66616c7365266261725f636f6c6f723d454541444143266261725f636f6c6f725f636f7665723d66616c7365" data-canonical-src="https://spotify-github-profile.kittinanx.com/api/view?uid=31inmpydgumsga6mxbbe6rvz7umq&amp;cover_image=true&amp;theme=novatorem&amp;show_offline=false&amp;background_color=121212&amp;interchange=false&amp;profanity=false&amp;hide_remaster=false&amp;bar_color=EEADAC&amp;bar_color_cover=false" style="max-width: 100%;">
-  </a>
-</p>
-<br clear="left">
-<div align="center" dir="auto">
-  <a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/9f3c72d382dc23c22fb27f2cf499a1aa7dd20eb60cc0af7e6e029c0bbc2d0bc8/68747470733a2f2f692e6962622e636f2f3335764844685a512f494d472d313137392e706e67"><img src="https://camo.githubusercontent.com/9f3c72d382dc23c22fb27f2cf499a1aa7dd20eb60cc0af7e6e029c0bbc2d0bc8/68747470733a2f2f692e6962622e636f2f3335764844685a512f494d472d313137392e706e67" width="100%" data-canonical-src="https://i.ibb.co/35vHDhZQ/IMG-1179.png" style="max-width: 100%;"></a>
-</div>
-</article>
-  </div>
-</div>
