@@ -17,9 +17,9 @@
   <br><br>
 
   <!-- Оверлей плеера Myslovitz - Nienawiść слева внизу (кликабельный, ведёт на Spotify) -->
-  <a href="https://spotify.com" target="_blank">
-    <img src="images/player.svg" width="340" alt="Myslovitz - Nienawiść" />
-  </a>
+<a href="https://spotify.com">
+  <img src="images/player.svg" width="350" alt="Myslovitz - Nienawiść" />
+</a>
 </div>
 
 <br clear="both"/>
