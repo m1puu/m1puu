@@ -13,7 +13,7 @@
 
 
 <div>
-  <img align="right" src="images333/nexe444.PNG" width="450" alt="Правое фото" />
+  <img align="right" src="images333/nexe444.PNG" width="420" alt="Правое фото" />
 
   <p>
     <sub>
