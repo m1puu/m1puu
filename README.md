@@ -21,7 +21,8 @@
       <br>
       (english isn't my first<br>
       language tho, so i will probably<br>
-      be a bit slow! srry :D)<br>
+      be a bit slow! srry :D)
+       <br><br>
       ✮ ⋆ ˚｡𖦹 ⋆｡°✩
       <br><br>
       i'm not really a talkative<br>
