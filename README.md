@@ -1,6 +1,6 @@
 <!-- 1. ФОТО В САМОМ ВЕРХУ -->
 <div align="center">
-  <img src="images/top.png" width="100%" alt="Верхний баннер" />
+  <img src="images2/top.png" width="100%" alt="Верхний баннер" />
 </div>
 
 <br>
@@ -14,8 +14,8 @@
 
 <!-- 3. СЕРЕДИНА БЕЗ РАМОК: ФОТО СЛЕВА — ТЕКСТ И ССЫЛКИ В ЦЕНТРЕ — ФОТО СПРАВА -->
 <div align="center">
-  <img align="left" src="images/left.png" width="450" alt="Фото слева" />
-  <img align="right" src="images/right.png" width="450" alt="Фото справа" />
+  <img align="left" src="images2/left.png" width="200" alt="Фото слева" />
+  <img align="right" src="images2/right.png" width="300" alt="Фото справа" />
   
   <br><br><br>
   
@@ -37,5 +37,5 @@
 
 <!-- 4. ФОТО В САМОМ НИЗУ -->
 <div align="center">
-  <img src="images/bottom.png" width="100%" alt="Нижний баннер" />
+  <img src="images2/bottom.png" width="100%" alt="Нижний баннер" />
 </div>
