@@ -1,16 +1,47 @@
-## Hi there 👋
+<!-- 1. ФОТО В САМОМ ВЕРХУ (баннер) -->
+<div align="center">
+  <img src="ССЫЛКА_НА_ВЕРХНЕЕ_ФОТО" width="100%" alt="Верхний баннер" />
+</div>
 
-<!--
-**m1puu/m1puu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br>
 
-Here are some ideas to get you started:
+<!-- 2. АНИМИРОВАННЫЙ ПЕЧАТАЮЩИЙСЯ ЗАГОЛОВОК -->
+<!-- Чтобы изменить текст, отредактируйте фразу после lines= (пробелы заменяйте на знак +) -->
+<div align="center">
+  <img src="https://demolab.com" alt="Typing SVG" />
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+<!-- 3. СЕРЕДИНА: ФОТО СЛЕВА — ТЕКСТ СО ССЫЛКАМИ В ЦЕНТРЕ — ФОТО СПРАВА -->
+<table align="center" width="100%">
+  <tr>
+    <!-- Левое фото -->
+    <td align="center" width="25%">
+      <img src="ССЫЛКА_НА_ЛЕВОЕ_ФОТО" width="180" alt="Фото слева" />
+    </td>
+    <!-- Центральный блок с текстом и ссылками -->
+    <td align="center" width="50%">
+      <h3>Обо мне и мои проекты</h3>
+      <p>
+        Здесь можно написать пару предложений о себе, своих увлечениях или текущих задачах.
+      </p>
+      <p>
+        🔗 <a href="https://example.com">Мой основной сайт</a><br>
+        🎨 <a href="https://example.com">Портфолио с работами</a><br>
+        💬 <a href="https://t.me">Написать в Telegram</a>
+      </p>
+    </td>
+    <!-- Правое фото -->
+    <td align="center" width="25%">
+      <img src="ССЫЛКА_НА_ПРАВОЕ_ФОТО" width="180" alt="Фото справа" />
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<!-- 4. ФОТО В САМОМ НИЗУ (футер) -->
+<div align="center">
+  <img src="ССЫЛКА_НА_НИЖНЕЕ_ФОТО" width="100%" alt="Нижний баннер" />
+</div>
